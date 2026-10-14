@@ -1,0 +1,11 @@
+CORREÇÃO DO GITHUB PAGES — habibs-2
+
+1. Copie vite.config.js para a raiz do repositório, junto de package.json.
+2. Copie deploy.yml para .github/workflows/deploy.yml no repositório.
+3. Faça commit e push desses arquivos na branch main.
+4. Em Settings > Pages > Build and deployment > Source, selecione GitHub Actions.
+5. Na aba Actions, acompanhe a publicação.
+6. Abra https://vinizinkkk-ui.github.io/habibs-2/ e atualize com Ctrl+F5.
+
+ATENÇÃO: o repositório precisa conter package.json com script "build": "vite build", além do src.js e style.css existentes.
+Não é necessário editar index.html; o Vite corrige os caminhos durante o build.
