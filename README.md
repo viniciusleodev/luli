@@ -1,14 +1,26 @@
-# LULIB'S22
+# LULIB'S22 — cardápio digital de paródia
 
-Site de paródia independente em HTML, CSS, JavaScript, Vite e Three.js.
+Projeto independente de estudo que simula a experiência de um site de restaurante, com identidade visual própria e conteúdo humorístico.
+
+## Funcionalidades presentes no código
+- Banners e campanhas em destaque.
+- Cardápio organizado por categorias.
+- Pesquisa e filtros de produtos.
+- Carrinho de compras demonstrativo.
+- Componentes interativos no frontend.
+- Imagens externas para ilustrar os itens.
+- Elemento 3D desenvolvido com Three.js.
+
+## Tecnologias
+- HTML
+- CSS
+- JavaScript
+- Vite
+- Three.js
 
 ## Como executar
-1. Abra esta pasta no VS Code.
-2. Abra o terminal.
-3. Execute `npm install`.
-4. Execute `npm run dev`.
-5. Abra o endereço local indicado pelo Vite (normalmente http://localhost:5173).
+1. Execute `npm install`.
+2. Execute `npm run dev`.
+3. Abra o endereço local informado pelo Vite.
 
-O site precisa de internet para carregar as fotos de demonstração do Unsplash e a fonte do Google Fonts. O modelo 3D é construído em código Three.js e não depende de imagem externa. Não há backend nem pagamentos reais.
-
-Os textos são paródias e as imagens são ilustrativas. Não existe vínculo com Habib's, PT ou PL.
+> Projeto de paródia e aprendizado. Não é um serviço oficial nem realiza pagamentos reais.
